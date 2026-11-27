@@ -1,3 +1,8 @@
-## 🌟 Hi, I'm Ivan
+### Hi, I'm Ivan 👋
+Senior Software Engineer in Warsaw. I build web products end to end: deep frontend
+in TypeScript/Vue, hands-on backend in Node.js, with a focus on accessibility,
+performance and product impact.
 
-I'm a passionate **Software Engineer** specializing in building **web applications**, delivering **well-accessable UI** and creating **high-quality UX**. With a focus on **problem-solving** and **innovation**, I'm driven by **collaboration**, continuous **improvement**, and a **passion** for building solutions that make an **impact**.
+**Stack:** TypeScript · Vue/Nuxt · React · Node.js/NestJS · PostgreSQL · AWS · Playwright
+
+Contributor to [vueuse](https://github.com/vueuse/vueuse/pulls?q=author%3Aishakhorski+is%3Amerged) · [LinkedIn](https://www.linkedin.com/in/ivan-shakhorski-b551b91ba)
